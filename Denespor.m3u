@@ -35,7 +35,7 @@ https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebiraz1.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1BB
-https://raw.githubusercontent.com/dusikizim/Trg/refs/heads/main/Dusib11.m3u8
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Aren1.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1C
 https://viptine.site/2/vavoo.php?hls=2919229346c4e9a95ddb3f.m3u8
@@ -53,42 +53,68 @@ http://turkiptvsatinal.com:8080/live/cngz6404/3c1e63656acb91dc/126272.m3u8
 #EXTINF :-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Aren2.m3u8
+
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2C
 https://viptine.site/2/vavoo.php?hls=250946619196f7d48e5d74.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2D
 https://viptine.site/2/vavoo.php?hls=28515391437e928cafd5dd.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2E
 https://viptine.site/2/vavoo.php?hls=323636291171b2af97d745.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebs3.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Aren3.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3C
 https://viptine.site/2/vavoo.php?hls=179745960216563080394f.m3u8
-
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3D
 https://viptine.site/2/vavoo.php?hls=2834514943d9fcc1df9594.m3u8
 
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 4
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 4BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Aren4.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 5
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT MAX 1
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 5BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Aren5.m3u8
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 1
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebsm1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 1BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Arenmax1.m3u8
+
+
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.
 hizliresim.com/D1OSuc.png",BEİN SPORT MAX 2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebsm2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 3BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Arenmax2.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/S1.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2BB
+https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/S2.m3u8
+
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets.m3u8
