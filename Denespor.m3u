@@ -28,7 +28,7 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?&app=2c6690bb-4021-4292-8ddc
 
 #EXTINF:0 type="stream" channelId="641", TRT SPOR A 
 https://tv-trtspor1.medya.trt.com.tr/master_1440.m3u8
-EXTINF:0 type="stream" channelId="641", TRT SPOR B
+#EXTINF:0 type="stream" channelId="641", TRT SPOR b 
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1A
