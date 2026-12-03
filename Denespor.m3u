@@ -43,12 +43,12 @@ https://viptine.site/2/vavoo.php?hls=2919229346c4e9a95ddb3f.m3u8
 https://viptine.site/2/vavoo.php?hls=5934938605e361d7e0ff0.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1E
 https://viptine.site/2/vavoo.php?hls=66217962033a2d3e9c47f.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1F
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1G
 https://sportsbite.org/247/beinsports1tr
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1DNK
 http://bigbosstv.live:8080/live/live:iptvtree/DNKIsU0W6VIFxhzW/114920.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1G
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1V
 http://turkiptvsatinal.com:8080/live/cngz6404/3c1e63656acb91dc/126272.m3u8
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1BJK
@@ -98,8 +98,7 @@ https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Arenmax1.m3u8
 
 
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.
-hizliresim.com/D1OSuc.png",BEİN SPORT MAX 2
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT MAX 2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebsm2.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 3BB
@@ -232,27 +231,8 @@ https://andro.evrenesoglu317.click/checklist/androstreamlivetv85.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", BEiN SPOR 1
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//beintv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", BEiN SPOR 2
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//bein2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", BEiN SPOR 3
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//bein3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", BEiN SPOR 4
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//bein4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", S Sport 1
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//s-sport/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", S Sport 2
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//s-sport2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Atom-Panel", TRT Spor
-#EXTVLCOPT:http-referrer=https://www.atomsportv518.top
-https://ladyboy.ardatvgs.cfd//trt-spor/tracks-v1a1/mono.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="TRGoals-Panel", TRGoals Ana
 https://deathless.pantonum1.workers.dev/taraftarium.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="TRGoals-Panel", BEiN SPOR 1 (Zirve)
