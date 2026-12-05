@@ -127,16 +127,29 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivetb7.m3u8
 
 #EXTINF:-1 tvg-name="iDMAN Tv" group-title="Diğer Kanallar",iDMAN Tv
 https://andro.evrenesoglu317.click/checklist/androstreamliveidm.m3u8
+
 #EXTINF:-1 tvg-name="Trt 1" group-title="Ulusal Kanallar",Trt 1
 https://andro.evrenesoglu317.click/checklist/androstreamlivetrt1.m3u8
+#EXTINF:-1 tvg-name="Trt 1" group-title="Ulusal Kanallar",Trt 1
+https://andro.evrenesoglu153.click/checklist/androstreamlivetrt1.m3u8
+
 #EXTINF:-1 tvg-name="Trt Spor" group-title="Ulusal Kanallar",Trt Spor
 https://andro.evrenesoglu317.click/checklist/androstreamlivetrts.m3u8
+#EXTINF:-1 tvg-name="Trt Spor" group-title="Ulusal Kanallar",Trt Spor
+https://andro.evrenesoglu53.click/checklist/androstreamlivetrts.m3u8
+
 #EXTINF:-1 tvg-name="Trt Spor Yıldız" group-title="Ulusal Kanallar",Trt Spor Yıldız
 https://andro.evrenesoglu317.click/checklist/androstreamlivetrtsy.m3u8
 #EXTINF:-1 tvg-name="Atv" group-title="Ulusal Kanallar",Atv
 https://andro.evrenesoglu317.click/checklist/androstreamliveatv.m3u8
+#EXTINF:-1 tvg-name="Atv" group-title="Ulusal Kanallar",Atv
+https://andro.evrenesoglu153.click/checklist/androstreamliveatv.m3u8
+
 #EXTINF:-1 tvg-name="A Spor" group-title="Ulusal Kanallar",A Spor
 https://andro.evrenesoglu317.click/checklist/androstreamliveas.m3u8
+#EXTINF:-1 tvg-name="A Spor" group-title="Ulusal Kanallar",A Spor
+https://andro.evrenesoglu153.click/checklist/androstreamliveas.m3u8
+
 #EXTINF:-1 tvg-name="A2" group-title="Ulusal Kanallar",A2
 https://andro.evrenesoglu317.click/checklist/androstreamlivea2.m3u8
 #EXTINF:-1 tvg-name="Tjk Tv" group-title="Yarış",Tjk Tv
@@ -147,6 +160,9 @@ https://andro.evrenesoglu317.click/checklist/androstreamliveht.m3u8
 https://andro.evrenesoglu317.click/checklist/androstreamlivenba.m3u8
 #EXTINF:-1 tvg-name="Tv8" group-title="Ulusal Kanallar",Tv8
 https://andro.evrenesoglu317.click/checklist/androstreamlivetv8.m3u8
+#EXTINF:-1 tvg-name="Tv8" group-title="Ulusal Kanallar",Tv8
+https://andro.evrenesoglu153.click/checklist/androstreamlivetv8.m3u8
+
 #EXTINF:-1 tvg-name="Tv8,5" group-title="Ulusal Kanallar",Tv8,5
 https://andro.evrenesoglu317.click/checklist/androstreamlivetv85.m3u8
 
