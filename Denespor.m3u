@@ -1,6 +1,12 @@
 #EXTM3U
 
 #EXTINF:0 type="stream" channelId="641", Ziraat Türkiye Kupası Tv
+https://api.codetabs.com/v1/proxy/?quest=http://ru01.spr24.net/5824/mpegts?token=nSbamDBvPQC9zu
+#EXTINF:0 type="stream" channelId="641", Ziraat Türkiye Kupası Tv
+
+#EXTINF:0 type="stream" channelId="641", Ziraat Türkiye Kupası Tv
+
+#EXTINF:0 type="stream" channelId="641", Ziraat Türkiye Kupası Tv
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/ztktv/playlist.m3u8
 #EXTINF:-1 tvg-id="88014" tvg-rec="3" tvg-logo="http://epg.one/img2/88014.png" group-title="Türkiye ",SPORTS TV
 https://live.sportstv.com.tr/hls/low/sportstv_hd/index.m3u8
