@@ -73,6 +73,8 @@ http://92.5.166.217/tv8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Wz8RZYbf/images-removebg-preview-(4).png" group-title="ULUSAL KANALLAR",A2
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+http://89.187.191.41/A2-HD-TR/video.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BnXW8gWm/Show-MAX-logo-svg.webp" group-title="ULUSAL KANALLAR",SHOW MAX
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Hx0FGv5V/Beyaz-tv-tr.webp" group-title="ULUSAL KANALLAR",BEYAZ TV
