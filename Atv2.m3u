@@ -8,6 +8,8 @@ https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
 http://89.187.191.41/TRT-1-HD-TR/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
 http://92.5.166.217/trt1
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="https://i.hizliresim.com/qxn7rxs.png" tvg-rec="3",TABii TV         
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
 https://tv-trt2.medya.trt.com.tr/master.m3u8
