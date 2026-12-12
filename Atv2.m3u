@@ -19,18 +19,30 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="3858" tvg-logo="http://epg.one/img2/3858.png" tvg-rec="3",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+http://92.5.166.217/kanald
 
-
-
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+http://92.5.166.217/atv
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rz2TGRSr/Show-TV-logo-svg.webp" group-title="ULUSAL KANALLAR",SHOW TV
 https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=88iye2ldl2ew&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/5t2XQD4g/atv-logo.png" group-title="ULUSAL KANALLAR",ATV
-https://cdn.filbox.com.tr/live/rm-cms32ar9y0002awcc9gr901c7/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/W4YhGStZ/Star-TV.png" group-title="ULUSAL KANALLAR",STAR TV
+
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=88jhb6leqiih&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/9QJM21dZ/20240406161353-Kanal-D.png" group-title="ULUSAL KANALLAR",KANAL D
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
+http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
+http://92.5.166.217/startv
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PJsfy7Hn/NOW-TV-(Turkey)-wordmark-red-svg.webp" group-title="ULUSAL KANALLAR",NOW
 https://cdn.filbox.com.tr/live/rm-cms32arbc0003awcc1f4evpvi/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/X7gNKxzY/367-3675294-kanal-7-avrupa-logo-hd-png-download-removebg-preview.png" group-title="ULUSAL KANALLAR",KANAL 7
