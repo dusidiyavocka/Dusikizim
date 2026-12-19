@@ -41,6 +41,8 @@ https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
 http://92.5.166.217/showtv
+#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
+https://euromediacenter.com/show-tv-6192-6192.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=88jhb6leqiih&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
