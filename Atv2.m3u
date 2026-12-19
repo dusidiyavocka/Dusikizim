@@ -19,7 +19,7 @@ https://tv-trt2.medya.trt.com.tr/master.m3u8
 http://176.65.153.12:6002/play/a066/index.m3u8
 #EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
 https://euromediacenter.com/trt-belgesel-241-241.m3u8
-#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
+#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",URETEN TURKIYE
 https://euromediacenter.com/ureten-turkiye-5084-5084.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2951" tvg-logo="http://epg.one/img2/2951.png" tvg-rec="0",TRT TURK HD
