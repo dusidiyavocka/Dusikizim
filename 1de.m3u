@@ -13,6 +13,12 @@ https://euromediacenter.com/deluxe-rap-23-23.m3u8
 https://euromediacenter.com/fluss-monster-38-38.m3u8
 #EXTINF:-1 tvg-logo="",FILM GOLD           
 https://euromediacenter.com/filmgold-germany-35-35.m3u8
+#EXTINF:-1 tvg-logo="",VEVO POP           
+https://euromediacenter.com/vevo-pop-germany-119-119.m3u8
+#EXTINF:-1 tvg-logo="",VEVO POP SCHLAGER           
+https://euromediacenter.com/vevo-schlager-pop-120-120.m3u8
+#EXTINF:-1 tvg-logo="",VOLKSMUSIC           
+https://euromediacenter.com/volksmusik-tv-121-121.m3u8
 
 #EXTINF:-1 tvg-logo="",[[[ TELEKOM SPORT ]]] (1).           
 https://viptine.site/2/vavoo.php?hls=21833873.m3u8
