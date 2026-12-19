@@ -10,16 +10,24 @@ http://89.187.191.41/TRT-1-HD-TR/tracks-v1a1/mono.ts.m3u8
 http://92.5.166.217/trt1
 #EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="https://i.hizliresim.com/qxn7rxs.png" tvg-rec="3",TABii TV         
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="https://i.hizliresim.com/qxn7rxs.png" tvg-rec="3",TRT 1         
+https://euromediacenter.com/trt-1-238-238.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
 http://176.65.153.12:6002/play/a066/index.m3u8
+#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
+https://euromediacenter.com/trt-belgesel-241-241.m3u8
+#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
+https://euromediacenter.com/ureten-turkiye-5084-5084.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2951" tvg-logo="http://epg.one/img2/2951.png" tvg-rec="0",TRT TURK HD
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="3858" tvg-logo="http://epg.one/img2/3858.png" tvg-rec="3",TRT AVAZ
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="3858" tvg-logo="http://epg.one/img2/3858.png" tvg-rec="3",TRT AVAZ
+https://euromediacenter.com/trt-1-240-240.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
