@@ -1,4 +1,19 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="",BBC TOP GEAR.           
+https://euromediacenter.com/bbc-top-gear-germany-13-13.m3u8
+#EXTINF:-1 tvg-logo="",BIBEL TV MUSIC           
+https://euromediacenter.com/bibel-tv-musik-16-16.m3u8
+#EXTINF:-1 tvg-logo="",DAS ERSTE HD           
+https://euromediacenter.com/das-erste-hd-20-20.m3u8
+#EXTINF:-1 tvg-logo="",DELUXE MUSIC HD           
+https://euromediacenter.com/deluxe-music-22-22.m3u8
+#EXTINF:-1 tvg-logo="",DELUXE RAP HD           
+https://euromediacenter.com/deluxe-rap-23-23.m3u8
+#EXTINF:-1 tvg-logo="",FLUSS MONDTER           
+https://euromediacenter.com/fluss-monster-38-38.m3u8
+#EXTINF:-1 tvg-logo="",FILM GOLD           
+https://euromediacenter.com/filmgold-germany-35-35.m3u8
+
 #EXTINF:-1 tvg-logo="",[[[ TELEKOM SPORT ]]] (1).           
 https://viptine.site/2/vavoo.php?hls=21833873.m3u8
 #EXTINF:-1 tvg-logo="",1-2-3.TV (6)
