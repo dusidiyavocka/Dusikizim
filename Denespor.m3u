@@ -36,11 +36,13 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?&app=2c6690bb-4021-4292-8ddc
 https://tv-trtspor1.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:0 type="stream" channelId="641", TRT SPOR b 
 https://tv-trtspor1.medya.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 1 53
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 1A
 https://andro.evrenesoglu153.click/checklist/androstreamlivebiraz1.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 1 41
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 1B
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.evrenesoglu141.click/checklist/androstreamlivebiraz1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1C
+https://andro.evrenesoglu101.click/checklist/androstreamlivebiraz1.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1BV
 https://viptine.site/2/vavoo.php?hls=2919229346c4e9a95ddb3f.m3u8
@@ -50,11 +52,8 @@ https://viptine.site/2/vavoo.php?hls=5934938605e361d7e0ff0.m3u8
 https://viptine.site/2/vavoo.php?hls=66217962033a2d3e9c47f.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 1DNK
 http://bigbosstv.live:8080/live/live:iptvtree/DNKIsU0W6VIFxhzW/114920.m3u8
-
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1BJK
 http://31.43.191.125:8080/live/restream/restream/141359.m3u8
-
-
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 1 81
 http://0v6ltnhf.virelloso.top/iptv/H8Z65MVLMM4E9Q/6781/index.m3u8
 
@@ -63,14 +62,16 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivebs2.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 2 41
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.evrenesoglu141.click/checklist/androstreamlivebs2.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 2C
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2C
-https://viptine.site/2/vavoo.php?hls=250946619196f7d48e5d74.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2D
-https://viptine.site/2/vavoo.php?hls=28515391437e928cafd5dd.m3u8
+https://viptine.site/2/vavoo.php?hls=250946619196f7d48e5d74.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2E
+https://viptine.site/2/vavoo.php?hls=28515391437e928cafd5dd.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 2F
 https://viptine.site/2/vavoo.php?hls=323636291171b2af97d745.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 2G
 https://sportsbite.org/247/beinsports2tr
 
@@ -79,6 +80,9 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivebs3.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 3B
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.evrenesoglu141.click/checklist/androstreamlivebs3.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 3
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs3.m3u8
+
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT 3C
 https://viptine.site/2/vavoo.php?hls=179745960216563080394f.m3u8
@@ -93,73 +97,149 @@ https://andro.evrenesoglu153.click/checklist/androstreamlivebs4.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 4 41
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.evrenesoglu141.click/checklist/androstreamlivebs4.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 4
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 5A
 https://andro.evrenesoglu153.click/checklist/androstreamlivebs5.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/D1OSuc.png" group-title="Selçuk-Panel", BEiN SPOR 5B
 #EXTVLCOPT:http-referrer=https://mahsunsports21.xyz/
 https://andro.evrenesoglu141.click/checklist/androstreamlivebs5.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN SPOR 5
+https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 1
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 1BB
-https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Arenmax1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN MAX 1
+https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
 
 
 
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN SPORT MAX 2
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",BEİN MAX 3BB
-https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/Arenmax2.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/idivxvp5.jpg" group-title="Selçuk-Panel", BEiN MAX 2
+https://andro.evrenesoglu141.click/checklist/androstreamlivebsm2.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1 HD
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1BB
-https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/S1.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 1BB
+https://andro.evrenesoglu141.click/checklist/androstreamlivess1.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2 HD
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2BB
-https://github.com/dusidiyavocka/Zeus/raw/refs/heads/main/S2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2B
+https://andro.evrenesoglu141.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",S SPORT 2C
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Selçuk-Panel", S Sport Plus 1
+https://andro.evrenesoglu153.click/checklist/androstreamlivessplus1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Selçuk-Panel", S Sport Plus 1
+https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
 
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT HD
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Selçuk-Panel", S Sport Plus 2
+https://andro.evrenesoglu101.click/checklist/androstreamlivessplus2.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/EOnkOB.jpg" group-title="Selçuk-Panel", S Sport Plus 2
+https://andro.evrenesoglu153.click/checklist/androstreamlivessplus2.m3u8
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 1 HD
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT B
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivets.m3u8
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 1A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 2 HD
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 1B
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 1C
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivets1.m3u8
+
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 2A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 3 HD
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 2B
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivets2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 2C
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
+
+
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 3A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 4 HD
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 3B
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 3C
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 4A
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 4B
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivets4.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TİVİBU SPORT 4C
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
+
+
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 1 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 1 HD
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivesm1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 1 HD
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 2 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 2 HD
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivesm2.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",SMART SPORT 2 HD
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivesm2.m3u8
+
+
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",EURO SPORT 1 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivees1.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",EURO SPORT 2 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivees2.m3u8
+
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TABİİ HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivetb.m3u8
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TABİİ 1 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivetb1.m3u8
+#EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TABİİ 1 HD
+#EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
+https://andro.evrenesoglu141.click/checklist/androstreamlivetb1.m3u8
+
 #EXTINF:-1 group-title="Spor" tvg-logo="https://i.hizliresim.com/D1OSuc.png",TABİİ 2 HD
 #EXTVLCOPT:http-referrer=https://mahsunsports12.xyz/
 https://andro.evrenesoglu153.click/checklist/androstreamlivetb2.m3u8
