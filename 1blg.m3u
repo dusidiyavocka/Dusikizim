@@ -1,3 +1,61 @@
+#EXTINF:0, ÇİFTÇİ TV 
+http://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
+
+#EXTINF:0, TRT BELGESEL 
+https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:0 tvg-logo="https://i.postimg.cc/d1SknPCZ/TRT-Belgesel-logo-2019-svg.png" group-title="ULUSAL ➾ BELGESEL",TRT BELGESEL 2K 
+https://tv-trtbelgesel.medya.trt.com.tr/master_1440.m3u8
+
+#EXTINF:0, D MAX HD
+https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7&token=M2pVYVN4MmRkazFOZW9PaWRISllXOVlJKzEybT
+#EXTINF:0, D MAX HD
+http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
+#EXTINF:0, ViJU NATURE RUS
+https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
+
+
+
+#EXTINF:0 tvg-logo="https://i.postimg.cc/pLDjv6w3/TLC-Logo-svg.png" group-title="ULUSAL ➾ BELGESEL",TLC 
+https://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
+#EXTINF:0 tvg-logo="https://i.postimg.cc/pLDjv6w3/TLC-Logo-svg.png" group-title="ULUSAL ➾ BELGESEL",TLC 
+https://dogus.daioncdn.net/tlc/tlc.m3u8?app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+
+
+#EXTINF:0 tvg-logo="https://i.postimg.cc/PqnbkVy3/In-Shot-20251210-111920820.png" group-title="ULUSAL ➾ BELGESEL",ITB TV 
+https://live.itbtvlive.com/itbtvlive/tracks-v1a1/mono.m3u8
+
+#EXTINF:0, SPORMAX WILD
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", BBC EARTH ENGLISH  
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", DOCU BOX ENGLISH  
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", IN. WILD ENGLISH  
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", BBC EARTH ENGLISH  
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+
+
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", NATURE TIME FRANCE
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", NATURE TIME ENGLISH
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", NATURE TIME FILLAND
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+
+
+#EXTINF:0 tvg-logo="https://i.imgur.com/ELHdRqI.png" group-title="ULUSAL ➾ BELGESEL", ÖZBEKİSTAN TARiHi
+https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
+
+
 #EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
 https://euromediacenter.com/trt-belgesel-241-241.m3u8
 #EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",URETEN TURKIYE
