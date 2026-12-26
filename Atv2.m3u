@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",VADİ FHD
+https://catcast.ismailturret.workers.dev/fanatikprimekurtlarvadisi.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
 https://tv-trt1.medya.trt.com.tr/master.m3u8
