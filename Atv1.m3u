@@ -3,124 +3,217 @@
 # ==========================================
 # 1. ULUSAL KANALLAR
 # ==========================================
+
+
 #EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6883/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2293/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2296/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2261/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2326/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2304/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2307/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6889/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="3",NOW FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2309/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/32214/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6893/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2301/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2274/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2596" tvg-logo="http://epg.one/img2/2596.png" tvg-rec="3",TV8 FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6896/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2596" tvg-logo="http://epg.one/img2/2596.png" tvg-rec="3",TV8 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2286/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3956" tvg-logo="http://epg.one/img2/3956.png" tvg-rec="3",KANAL 7 FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6903/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3957" tvg-logo="http://epg.one/img2/3957.png" tvg-rec="3",KANAL 7 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6904/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2668" tvg-logo="http://epg.one/img2/2668.png" tvg-rec="3",BEYAZ TV FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6906/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2668" tvg-logo="http://epg.one/img2/2668.png" tvg-rec="3",BEYAZ TV HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2310/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2668" tvg-logo="http://epg.one/img2/2668.png" tvg-rec="3",BEYAZ TV
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6907/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2607" tvg-logo="http://epg.one/img2/2607.png" tvg-rec="3",TEVE2 FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2306/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2607" tvg-logo="http://epg.one/img2/2607.png" tvg-rec="3",TEVE2 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6910/index.m3u8
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
+https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
+http://89.187.191.41/TRT-1-HD-TR/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="http://epg.one/img2/2598.png" tvg-rec="3",TRT 1 FHD
+https://euromediacenter.com/trt-1-238-238.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2598" tvg-logo="https://i.hizliresim.com/qxn7rxs.png" tvg-rec="3",TABii TV         
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3819" tvg-logo="http://epg.one/img2/3819.png" tvg-rec="3",TV4 HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2321/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3819" tvg-logo="http://epg.one/img2/3819.png" tvg-rec="3",TV4
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6753/index.m3u8
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3964" tvg-logo="http://epg.one/img2/3964.png" tvg-rec="3",360 TV HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2320/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3964" tvg-logo="http://epg.one/img2/3964.png" tvg-rec="3",360 TV HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2320/index.m3u8
-
-#EXTINF:0 group-title="Ulusal" tvg-id="3961" tvg-logo="http://epg.one/img2/3961.png" tvg-rec="3",A2 TV HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2260/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3961" tvg-logo="http://epg.one/img2/3961.png" tvg-rec="3",A2 TV
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6908/index.m3u8
-
-#EXTINF:0 group-title="Ulusal" tvg-id="2614" tvg-logo="http://epg.one/img2/2614.png" tvg-rec="3",TV 8.5 FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6899/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2614" tvg-logo="http://epg.one/img2/2614.png" tvg-rec="3",TV 8.5 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6898/index.m3u8
-
-#EXTINF:0 group-title="Ulusal" tvg-id="2602" tvg-logo="http://epg.one/img2/2602.png" tvg-rec="3",DMAX FHD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2290/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2602" tvg-logo="http://epg.one/img2/2602.png" tvg-rec="3",DMAX HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/2300/index.m3u8
-
-#EXTINF:0 group-title="Ulusal" tvg-id="3968" tvg-logo="http://epg.one/img2/3968.png" tvg-rec="3",TLC HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6914/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3968" tvg-logo="http://epg.one/img2/3968.png" tvg-rec="3",TLC
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6915/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
+http://176.65.153.12:6002/play/a066/index.m3u8
+#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",TRT BELGESEL
+https://euromediacenter.com/trt-belgesel-241-241.m3u8
+#EXTINF:0 group-title="Belgesel" tvg-id="3907" tvg-logo="http://epg.one/img2/3907.png" tvg-rec="3",URETEN TURKIYE
+https://euromediacenter.com/ureten-turkiye-5084-5084.m3u8
 
 #EXTINF:0 group-title="Ulusal" tvg-id="2951" tvg-logo="http://epg.one/img2/2951.png" tvg-rec="0",TRT TURK HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/2281/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="2951" tvg-logo="http://epg.one/img2/2951.png" tvg-rec="3",TRT TURK
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6798/index.m3u8
-
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="3858" tvg-logo="http://epg.one/img2/3858.png" tvg-rec="3",TRT AVAZ
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6799/index.m3u8
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:0 group-title="Ulusal" tvg-id="3858" tvg-logo="http://epg.one/img2/3858.png" tvg-rec="3",TRT AVAZ
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6799/index.m3u8
+https://euromediacenter.com/trt-1-240-240.m3u8
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6884/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3939" tvg-logo="http://epg.one/img2/3939.png" tvg-rec="3",TRT 2 HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6884/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2605" tvg-logo="http://epg.one/img2/2605.png" tvg-rec="3",KANAL D
+http://92.5.166.217/kanald
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3941" tvg-logo="http://epg.one/img2/3941.png" tvg-rec="3",ATV AVRUPA
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6888/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3941" tvg-logo="http://epg.one/img2/3941.png" tvg-rec="3",ATV AVRUPA
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6888/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2600" tvg-logo="http://epg.one/img2/2600.png" tvg-rec="3",ATV HD
+http://92.5.166.217/atv
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3943" tvg-logo="http://epg.one/img2/3943.png" tvg-rec="3",SHOW MAX
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6890/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3943" tvg-logo="http://epg.one/img2/3943.png" tvg-rec="3",SHOW MAX
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6890/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
+https://ciner.daioncdn.net/showtv/showtv_1080p.m3u8?ex=1664766175&st=RBzhSuGauna0OGld-DJUVA&tv=1&sid=88iye2ldl2ew&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558&ce=3
+#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
+http://92.5.166.217/showtv
+#EXTINF:0 group-title="Ulusal" tvg-id="2608" tvg-logo="http://epg.one/img2/2608.png" tvg-rec="3",Show TV HD
+https://euromediacenter.com/show-tv-6192-6192.m3u8
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3945" tvg-logo="http://epg.one/img2/3945.png" tvg-rec="3",EURO D
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6892/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3945" tvg-logo="http://epg.one/img2/3945.png" tvg-rec="3",EURO D
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6892/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=88jhb6leqiih&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
+http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2593" tvg-logo="http://epg.one/img2/2593.png" tvg-rec="3",STAR TV FHD
+http://92.5.166.217/startv
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3947" tvg-logo="http://epg.one/img2/3947.png" tvg-rec="3",EURO STAR
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6894/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3947" tvg-logo="http://epg.one/img2/3947.png" tvg-rec="3",EURO STAR
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6894/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD
+https://cdn.filbox.com.tr/live/rm-cms32arbc0003awcc1f4evpvi/index.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="9801" tvg-logo="http://epg.one/img2/9801.png" tvg-rec="0",NOW HD
+http://92.5.166.217/nowtv
 
-#EXTINF:0 group-title="Ulusal" tvg-id="3950" tvg-logo="http://epg.one/img2/3950.png" tvg-rec="3",TV8 INT HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6897/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3950" tvg-logo="http://epg.one/img2/3950.png" tvg-rec="3",TV8 INT HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6897/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3958" tvg-logo="http://epg.one/img2/3958.png" tvg-rec="3",Kanal 7 INT HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/275EP3V8V4MZHG8KQGLFDPSK/6905/index.m3u8
-#EXTINF:0 group-title="Ulusal" tvg-id="3958" tvg-logo="http://epg.one/img2/3958.png" tvg-rec="3",Kanal 7 INT HD
-http://eypv0ag4.siauliairsavlt.pw/iptv/2DRFP4PXP5RHZT/6905/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7gNKxzY/367-3675294-kanal-7-avrupa-logo-hd-png-download-removebg-preview.png" group-title="ULUSAL KANALLAR",KANAL 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8
+#EXTINF:-1 tvg-id="Kanal7Avrupa.tr"tvg-name="KANAL 7 Avrupa TR"   tvg-logo="https://picon-13398.kxcdn.com/kanal7avrupatr.jpg" group-title="ULUSAL",KANAL 7 AVRUPA ᴴᴰ
+https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+
+#EXTINF:0 group-title="Ulusal" tvg-id="2596" tvg-logo="http://epg.one/img2/2596.png" tvg-rec="3",TV8 HD
+https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+#EXTINF:0 group-title="Ulusal" tvg-id="2596" tvg-logo="http://epg.one/img2/2596.png" tvg-rec="3",TV8 HD
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2596" tvg-logo="http://epg.one/img2/2596.png" tvg-rec="3",TV8 HD
+http://92.5.166.217/tv8
+
+#EXTINF:0 group-title="Ulusal" tvg-id="2614" tvg-logo="http://epg.one/img2/2614.png" tvg-rec="3",TV 8.5 FHD
+https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?&sid=7p0y8eyjbgtu&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3
+#EXTINF:0 group-title="Ulusal" tvg-id="2614" tvg-logo="http://epg.one/img2/2614.png" tvg-rec="3",TV 8.5 FHD
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2614" tvg-logo="http://epg.one/img2/2614.png" tvg-rec="3",TV 8.5 FHD
+http://92.5.166.217/tv8
+
+#EXTINF:0 group-title="Ulusal" tvg-id="3961" tvg-logo="http://epg.one/img2/3961.png" tvg-rec="3",A2 TV HD
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="3961" tvg-logo="http://epg.one/img2/3961.png" tvg-rec="3",A2 TV HD
+http://89.187.191.41/A2-HD-TR/video.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="3961" tvg-logo="http://epg.one/img2/3961.png" tvg-rec="3",A2 TV HD
+http://92.5.166.217/a2
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BnXW8gWm/Show-MAX-logo-svg.webp" group-title="ULUSAL KANALLAR",SHOW MAX
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Hx0FGv5V/Beyaz-tv-tr.webp" group-title="ULUSAL KANALLAR",BEYAZ TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gcD1N5mX/360-tr.webp" group-title="ULUSAL KANALLAR",360
+https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/htJw4txs/20250809846224.png" group-title="ULUSAL KANALLAR",TV4
+https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
+
+#EXTINF:0 group-title="Ulusal" tvg-id="2607" tvg-logo="http://epg.one/img2/2607.png" tvg-rec="3",TEVE2 HD
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2607" tvg-logo="http://epg.one/img2/2607.png" tvg-rec="3",TEVE2 HD
+https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:0 group-title="Ulusal" tvg-id="2607" tvg-logo="http://epg.one/img2/2607.png" tvg-rec="3",TEVE2 HD
+https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?&sid=7uxeo0kx44nq&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3
+ff
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L53YGPmM/logo-v5.png" group-title="AVRUPA KANALLARI",EURO D
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/m2V1w7dp/TV8-Int-logosu-removebg-preview.png" group-title="AVRUPA KANALLARI",TV8 İNT
+http://176.65.153.12:6004/play/a01t/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rm6Dmjmc/images-removebg-preview-(5).png" group-title="AVRUPA KANALLARI",EURO STAR
+http://176.65.153.12:6001/play/a04q/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j2xdwFrb/TRT-Turk-logosu.png" group-title="AVRUPA KANALLARI",TRT TÜRK
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KcfYSxnm/TRT-Avaz-logo-(2009-2020).png" group-title="AVRUPA KANALLARI",TRT AVAZ
+https://tv-trtavaz.medya.trt.com.tr/master_1440.m3u8
+
+#EXTINF:-1 tvg-logo="https://img-tlctv.mncdn.com/logo.png?v=1.1" group-title="ULUSAL KANALLAR",TLC
+http://176.65.153.66:6001/play/a01v/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2jPJ3d2z/16146-removebg-preview.png" group-title="ULUSAL KANALLAR",TYT TÜRK
+https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nzkhTkNd/flash-tv-removebg-preview.png" group-title="ULUSAL KANALLAR",FLASH TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/mt_0.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HTWLwcJB/n-Shot-20261003-233516627.png" group-title="ULUSAL KANALLAR",TELEZEN
+https://telezen-stream.wisp.uno/telezen.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/6pm8rnhb.png" group-title="ULUSAL KANALLAR",KANAL 1
+http://176.65.153.40:6002/play/a01e/index.m3u8
+
+rr
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqQZynzK/38368227-ico.png" group-title="SİNEMA/DİZİ KANALLARI",FLUX TV
+https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5jd1nmms/38876648-ico.png" group-title="SİNEMA/DİZİ KANALLARI",TELEON
+https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/chunklist_w2028408927.m3u8
+#EXTINF:-1 tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" group-title="SİNEMA/DİZİ KANALLARI",Bİ KANAL
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yS5jp8R/69b468997c5a5-1773430937-removebg-preview.png" group-title="SİNEMA/DİZİ KANALLARI",TİVİ 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lriu4jlj.png" group-title="SİNEMA/DİZİ KANALLARI",SİRİUS TV
+https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/jzok414r.png" group-title="SİNEMA/DİZİ KANALLARI",DENİZ POSTASI TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/dszsyuyq.png" group-title="SİNEMA/DİZİ KANALLARI",ŞABAN TV
+https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ocwpfya7.png" group-title="SİNEMA/DİZİ KANALLARI",CENNET MAHALLESİ TV
+https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/4b5huwxzCeL.png" group-title="SİNEMA/DİZİ KANALLARI",AKASYA DURAĞI TV
+https://canli-tv.ismayilbaba611.workers.dev/stream.m3u8
+#EXTINF:-1 tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" group-title="SİNEMA/DİZİ KANALLARI",CİNE 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png" group-title="SİNEMA/DİZİ KANALLARI",CİNE 5 TV
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jS1HX7WF/37615020-ico.png" group-title="SİNEMA/DİZİ KANALLARI",PATİ TV
+http://45.88.139.156/d/live/out.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/1vwfucg5.png" group-title="SİNEMA/DİZİ KANALLARI",GÖPSEN TV
+https://canli.gopsentv.com:3604/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFjW271w/37606681-ico.png" group-title="SİNEMA/DİZİ KANALLARI",BAŞKA TV
+https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/baska-tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/j2k7tiuv.png" group-title="SİNEMA/DİZİ KANALLARI",YANSIMA SİNEMA
+http://162.212.179.32/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/yzvued9p.png" group-title="SİNEMA/DİZİ KANALLARI",YANSIMA NOSTALJİ
+http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/dyekf50t.png" group-title="SİNEMA/DİZİ KANALLARI",SDM SİNEMA
+https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/t20j2tfo.png" group-title="SİNEMA/DİZİ KANALLARI",RİZE TÜRK TV
+https://yayin.rizeturk.com:3777/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGYfx25t/38333816-ico.png" group-title="SİNEMA/DİZİ KANALLARI",DİGİNET CİNEMA
+https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/vqsug3ex.png" group-title="SİNEMA/DİZİ KANALLARI",TRT NOSTALJİ
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/u2oc8lce.png" group-title="SİNEMA/DİZİ KANALLARI",TVB
+https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wT6V9GD3/37586347-ico.png" group-title="SİNEMA/DİZİ KANALLARI",FİLMSCREEN İNT
+https://edge-e3.evrideo.tv/f2dcbecf-5af0-47db-a82e-032112050a23_1000027346_HLS/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YC4FPSR2/In-Shot-20250209-215704320.png" group-title="SİNEMA/DİZİ KANALLARI",TABİİ TV
+https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/ui9jCyKLJbY.png" group-title="SİNEMA/DİZİ KANALLARI",MAX TV
+http://maxmedya.duckdns.org/akamaissh101/ssh101/maxtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHN8Lrp/38943114-ico.png" group-title="SİNEMA/DİZİ KANALLARI",MAX YERLİ
+http://162.212.179.32/akamaissh101/ssh101/maxyerli/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/nsxye31r.png" group-title="SİNEMA/DİZİ KANALLARI",MAX PREMİER
+http://162.212.179.32/akamaissh101/ssh101/maxpremier/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/q7zJ3PBF/22382-removebg-preview.png" group-title="SİNEMA/DİZİ KANALLARI",MAX DİZİ
+http://162.212.179.32/akamaissh101/ssh101/maxdizi/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/adxuo3wb.png" group-title="SİNEMA/DİZİ KANALLARI",FİX TV
+https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/VP-NLRX.png" group-title="SİNEMA/DİZİ KANALLARI",RESURRECTİON CHANNEL
+https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/resurrection-channel-tv.m3u8
+#EXTINF:-1 tvg-logo="https://ia601404.us.archive.org/9/items/t.star_10_21_2026/STAR1.png" group-title="SİNEMA/DİZİ KANALLARI",STAR 1
+http://162.212.179.32/akamaissh101/ssh101/tilaf_tv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://ia601404.us.archive.org/9/items/t.star_10_21_2026/STAR2.png" group-title="SİNEMA/DİZİ KANALLARI",STAR 2
+http://162.212.179.32/akamaissh101/ssh101/tilaf_tv2/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://ia601404.us.archive.org/9/items/t.star_10_21_2026/Turkmax.png" group-title="SİNEMA/DİZİ KANALLARI",TÜRKMAX
+http://162.212.179.32/akamaissh101/ssh101/turk_max/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://ia601404.us.archive.org/9/items/t.star_10_21_2026/HBB_TV.gif" group-title="SİNEMA/DİZİ KANALLARI",HBB
+http://162.212.179.32/akamaissh101/ssh101/hbb_tv/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://ia601404.us.archive.org/9/items/t.star_10_21_2026/MEGA_ON.png" group-title="SİNEMA/DİZİ KANALLARI",MEGA ON
+http://162.212.179.32/akamaissh101/ssh101/mega_on/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/1nyeqpar.png" group-title="SİNEMA/DİZİ KANALLARI",TÜRK 6
+http://162.212.179.32/akamaissh101/ssh101/turk6/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vNmtL8C/23111-removebg-preview.png" group-title="SİNEMA/DİZİ KANALLARI",DENGE MOVİE TV
+http://162.212.179.32/akamaissh101/ssh101/dengemovie/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LDFVqKhh/23113-removebg-preview.png" group-title="SİNEMA/DİZİ KANALLARI",DENGE YEŞİLÇAM TV
+http://162.212.179.32/akamaissh101/ssh101/denge1/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/on1bgkjg.png" group-title="SİNEMA/DİZİ KANALLARI",ZİRVE SA
+http://maxmedya.duckdns.org/akamaissh101/ssh101/zirvesa/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/nfphas7u.png" group-title="SİNEMA/DİZİ KANALLARI",ZİRVE SA SİNEMA
+http://maxmedya.duckdns.org/akamaissh101/ssh101/zirvesinema/playlist.m3u8
 
 # ==========================================
 # 2. SİNEMA VE DİZİ KANALLARI
