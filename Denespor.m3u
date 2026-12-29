@@ -348,19 +348,26 @@ https://andro.evrenesoglu101.click/checklist/androstreamliveatv.m3u8
 https://andro.evrenesoglu141.click/checklist/androstreamliveatv.m3u8
 
 #EXTINF:-1 tvg-name="A Spor" group-title="Ulusal Kanallar",A Spor
-https://andro.evrenesoglu317.click/checklist/androstreamliveas.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamliveas.m3u8
+#EXTINF:-1 tvg-name="A Spor" group-title="Ulusal Kanallar",A Spor
+https://andro.evrenesoglu141.click/checklist/androstreamliveas.m3u8
+
 #EXTINF:-1 tvg-name="A2" group-title="Ulusal Kanallar",A2
 https://andro.evrenesoglu317.click/checklist/androstreamlivea2.m3u8
 #EXTINF:-1 tvg-name="Tjk Tv" group-title="Yarış",Tjk Tv
 https://andro.evrenesoglu317.click/checklist/androstreamlivetjk.m3u8
+
 #EXTINF:-1 tvg-name="Ht Spor" group-title="Spor",Ht Spor
-https://andro.evrenesoglu317.click/checklist/androstreamliveht.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamliveht.m3u8
+#EXTINF:-1 tvg-name="Ht Spor" group-title="Spor",Ht Spor
+https://andro.evrenesoglu141.click/checklist/androstreamliveht.m3u8
+
 #EXTINF:-1 tvg-name="Nba Tv" group-title="Spor",Nba Tv
-https://andro.evrenesoglu317.click/checklist/androstreamlivenba.m3u8
+https://andro.evrenesoglu141.click/checklist/androstreamlivenba.m3u8
 #EXTINF:-1 tvg-name="Tv8" group-title="Ulusal Kanallar",Tv8
-https://andro.evrenesoglu317.click/checklist/androstreamlivetv8.m3u8
+https://andro.evrenesoglu141.click/checklist/androstreamlivetv8.m3u8
 #EXTINF:-1 tvg-name="Tv8,5" group-title="Ulusal Kanallar",Tv8,5
-https://andro.evrenesoglu317.click/checklist/androstreamlivetv85.m3u8
+https://andro.evrenesoglu141.click/checklist/androstreamlivetv85.m3u8
 
 
 
