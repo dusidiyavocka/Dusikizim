@@ -4,8 +4,8 @@
 https://yayin.santraltr.com/hls/arabeskyeni.m3u8
 #EXTINF:-1 tvg-logo="https://prodigits.co.uk/pthumbs/screensavers/down/music/music_nfry24jt.gif" group-title="TR | MÜZIK",Arma
 https://yayin.santraltr.com/hls/arma.m3u8
-#EXTINF:-1 tvg-logo="https://prodigits.co.uk/pthumbs/screensavers/down/music/music_nfry24jt.gif" group-title="TR | MÜZIK",Bayzan Music
-https://catcast.ismailturret.workers.dev/bayzan-music.m3u8
+#EXTINF:-1 tvg-logo="https://prodigits.co.uk/pthumbs/screensavers/down/music/music_nfry24jt.gif" group-title="TR | MÜZIK",fufu Music
+http://65.108.239.207/sinemaaksiyon/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://prodigits.co.uk/pthumbs/screensavers/down/music/music_nfry24jt.gif" group-title="TR | MÜZIK",Dost tv
 https://yayin.santraltr.com/hls/dost.m3u8
